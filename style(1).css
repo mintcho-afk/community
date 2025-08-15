@@ -1,0 +1,11 @@
+:root {
+  /* CSS Variables */
+  --cyan: #3C8067;
+  --cream: #F2EBE3;
+  --navy: #1C232B;
+  --grey: #6C7289;
+  --white: #FFFFFF;
+
+  /* Root font size */
+  font-size: 14px;
+}
